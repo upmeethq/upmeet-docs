@@ -1,37 +1,64 @@
 ---
-title: "Common Errors"
-description: "Errors that can be experienced in UpMeet"
+title: "Troubleshoot a call"
+sidebarTitle: "Troubleshooting"
+description: "Get back into your meeting when joining, audio, camera or other call features aren't working."
 icon: "triangle-exclamation"
 ---
 
-<Note>Please contact us if an error is significantly disrupting your experience. team@upmeet.me</Note>
+## I can't join a meeting
 
-## "Device in use" / "Another app is using your camera"
-**It looks like the device you are using is already using your camera with another
-app.** Close the app that is causing your camera to be used then refresh UpMeet.
-If that does not work, restart your device to see if that fixes the issue.
+1. Check the full room link with your host, especially if it's an old invitation.
+2. If the page says **Waiting for the host**, wait for approval. This isn't a connection error.
+3. If the page stays on **Joining…**, refresh the page and try again.
+4. Check that your internet connection is working. Try a different network or an up-to-date browser if possible.
+5. Check [UpMeet's service status](https://status.upmeet.me/) for known incidents.
 
-## "Unblock your camera and mic"
-In your browser search bar, there is commonly a camera or mic, click on this and
-press allow then refresh the page. If this does not work make sure your device's
-camera and mic are enabled at the system-level.
-- Chrome Desktop: https://support.google.com/chrome/answer/2693767
-- Safari macOS: https://support.apple.com/en-gb/guide/safari/ibrwe2159f50/mac
+If you need the previous meeting experience for compatibility, choose **Switch to Legacy** in the lobby.
 
-## "No camera or mic detected"
-This means that your device is not detecting any camera or mic. This is a
-hardware issue or your device does not have one at all. In the meantime use
-another device or listen to others.
+## Camera or microphone isn't working
 
-## Code: ERR_FATAL
-This is when a error which has severly impacted your call has happened. When this happens it usually takes you to the left meeting screen however this is not always the case.
-**One reason why this happens commonly is when the meeting is full/when there are too many people in a call at one time.**
+### Your browser has blocked access
 
-## Code: ERR_NONFATAL
-This is when a non-fatal error has happened. **This shouldn't affect your meeting however it might mean that one or more features or settings aren't working properly.** It might be a good idea to refresh if you aren't the host of an active breakout session.
+Open the site permissions beside the address bar and allow UpMeet to use your camera and microphone. If needed, also allow your browser to use those devices in your computer's privacy settings. Refresh the meeting and try again.
 
-## Code: ERR_TSED
-This is when the transcription service errors. **This usually happens when captions are enabled.**
+Browser-specific instructions:
 
-## Any other error with a red banner
-**This is our error system telling you the issue,** when this happens we also get notified. Please contact us if the error is incorrect or is causing major issues with your experience.
+- [Chrome: manage camera and microphone access](https://support.google.com/chrome/answer/2693767)
+- [Safari on Mac: website settings](https://support.apple.com/en-gb/guide/safari/ibrwe2159f50/mac)
+
+### Device in use or not detected
+
+Close any other app that may be using your camera or microphone, reconnect external devices and refresh the meeting. In UpMeet, select the arrow beside the camera or microphone to choose the right device. If the device still doesn't appear, test it in another application.
+
+You can join without a camera or microphone if you only need to listen. Keep companion mode off if you need to hear other participants.
+
+## I can't hear anyone
+
+- Check your system volume and output device.
+- Open the microphone dropdown or **Settings > Audio & video** and select the correct speaker, where available.
+- Check you didn't select **Join without camera or audio** when joining. If you did, rejoin without companion mode.
+- Ask the speaker to confirm that their microphone is not muted.
+
+## Sound or video keeps cutting out
+
+Try switching to a more stable connection, closing other bandwidth-intensive apps and turning off your camera temporarily. You can continue using audio while video is off.
+
+## A feature isn't working
+
+- **Screen sharing:** Check your browser or system screen recording permissions and try again.
+- **Shared browser:** Check your connection; retry, or use screen sharing while you wait.
+- **Recordings:** Check your room permissions and ask the room owner to check the dashboard.
+- **Live captions:** Try again in a moment. If captions still won't start, you can carry on with the call.
+
+Older meeting interfaces may display error codes such as `ERR_FATAL`, `ERR_NONFATAL` or `ERR_TSED`. Note the exact error if you need help.
+
+## Contact support
+
+If the issue keeps happening, email [team@upmeet.me](mailto:team@upmeet.me) with:
+
+- What you were trying to do and any error message you saw.
+- Your browser, device and operating system.
+- When the issue happened, including your time zone.
+- Whether the issue affects one meeting or every meeting.
+
+Avoid sending passwords, API tokens or confidential meeting content. A cropped screenshot of the error can be useful.

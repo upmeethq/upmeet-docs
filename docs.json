@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "UpMeet",
   "colors": {
-    "primary": "#374CF8",
-    "light": "#4756FF",
-    "dark": "#5147F9"
+    "primary": "#4844DC",
+    "light": "#A5A2FF",
+    "dark": "#4844DC"
   },
   "logo": {
     "light": "/logo/light.svg",
@@ -15,58 +15,65 @@
   "favicon": "/logo/favicon.svg",
   "background": {
     "color": {
-      "light": "#f7f7f2",
-      "dark": "#0b0b0f"
+      "light": "#F9F8F5",
+      "dark": "#111114"
     }
   },
   "navbar": {
     "primary": {
       "type": "button",
-      "label": "Sign In",
-      "href": "https://dash.upmeet.me/"
+      "label": "Open UpMeet",
+      "href": "https://upmeet.me/dashboard"
     }
   },
   "navigation": {
     "global": {
       "anchors": [
         {
-          "anchor": "Get in Touch",
-          "icon": "question",
-          "href": "mailto:team@upmeet.me",
-          "color": {
-            "light": "#374CF8",
-            "dark": "#2438d8"
-          }
+          "anchor": "Contact support",
+          "icon": "circle-question",
+          "href": "mailto:team@upmeet.me"
         },
         {
-          "anchor": "Status",
+          "anchor": "System status",
           "icon": "cloud-check",
-          "href": "https://status.upmeet.me/",
-          "color": {
-            "light": "#374CF8",
-            "dark": "#2438d8"
-          }
+          "href": "https://status.upmeet.me/"
         }
       ]
     },
     "groups": [
       {
-        "group": "Hubs",
+        "group": "Getting started",
         "pages": [
           "welcome",
+          "help/dashboard",
+          "help/join-meeting"
+        ]
+      },
+      {
+        "group": "In a meeting",
+        "pages": [
+          "help/meeting-controls",
+          "help/host-controls",
+          "help/shared-browser",
+          "help/recordings",
+          "help/ai"
+        ]
+      },
+      {
+        "group": "Account and integrations",
+        "pages": [
+          "help/branding",
+          "integrations",
+          "help/billing",
           "security"
         ]
       },
       {
-        "group": "Guides",
+        "group": "Help and troubleshooting",
         "pages": [
-          "integrations",
           "faqs",
-          "help/ai",
-          "help/dashboard",
-          "help/shared-browser",
-          "help/common-errors",
-          "help/billing"
+          "help/common-errors"
         ]
       },
       {
@@ -85,5 +92,98 @@
       "x": "https://x.com/upmeethq",
       "github": "https://github.com/upmeethq"
     }
-  }
+  },
+  "description": "Learn how to create, join and customise meetings with UpMeet.",
+  "fonts": {
+    "family": "Allo",
+    "source": "/fonts/AlloVariableFriendly.woff2",
+    "format": "woff2"
+  },
+  "redirects": [
+    {
+      "source": "/help/basics",
+      "destination": "/help/meeting-controls",
+      "permanent": true
+    },
+    {
+      "source": "/integrations-providers",
+      "destination": "/integrations",
+      "permanent": true
+    },
+    {
+      "source": "/integrations/clickup",
+      "destination": "/integrations",
+      "permanent": true
+    },
+    {
+      "source": "/integrations/notion",
+      "destination": "/integrations",
+      "permanent": true
+    },
+    {
+      "source": "/integrations/website-installation",
+      "destination": "/integrations",
+      "permanent": true
+    },
+    {
+      "source": "/call-error-messages",
+      "destination": "/help/common-errors",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/legal/terms",
+      "permanent": true
+    },
+    {
+      "source": "/recording-inprogress",
+      "destination": "/legal/recording-inprogress",
+      "permanent": true
+    },
+    {
+      "source": "/old/ai",
+      "destination": "/help/ai",
+      "permanent": true
+    },
+    {
+      "source": "/old/controls",
+      "destination": "/help/host-controls",
+      "permanent": true
+    },
+    {
+      "source": "/old/frequently-asked",
+      "destination": "/faqs",
+      "permanent": true
+    },
+    {
+      "source": "/old/integrations-hub",
+      "destination": "/integrations",
+      "permanent": true
+    },
+    {
+      "source": "/old/meeting-interface",
+      "destination": "/help/meeting-controls",
+      "permanent": true
+    },
+    {
+      "source": "/old/onboarding-401",
+      "destination": "/help/common-errors",
+      "permanent": true
+    },
+    {
+      "source": "/old/payments",
+      "destination": "/help/billing",
+      "permanent": true
+    },
+    {
+      "source": "/old/recording",
+      "destination": "/help/recordings",
+      "permanent": true
+    },
+    {
+      "source": "/old/security-hub",
+      "destination": "/security",
+      "permanent": true
+    }
+  ]
 }
