@@ -1,0 +1,103 @@
+/* Keep the native Mintlify layout and search. Custom styling is scoped to
+   UpMeet's welcome panel so the reading experience remains familiar. */
+.upmeet-welcome-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: 1.5rem;
+  overflow: hidden;
+  isolation: isolate;
+  margin: 1.5rem 0 2.25rem;
+  padding: 2rem 1.75rem;
+  border-radius: 1rem;
+  border: 1px solid rgb(25 30 32 / 16%);
+  background: #29545a;
+  color: #fff;
+}
+.upmeet-welcome-banner > img.upmeet-welcome-art {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+  margin: 0;
+  border-radius: 0;
+}
+.upmeet-welcome-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(100deg, rgb(14 30 33 / 86%), rgb(19 38 43 / 46%));
+}
+.upmeet-welcome-banner-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.upmeet-welcome-banner .upmeet-welcome-eyebrow {
+  color: #e1e6dc;
+  margin: 0 0 .65rem;
+  font-size: .6875rem;
+  line-height: 1.15;
+  font-weight: 650;
+  letter-spacing: .09em;
+}
+.upmeet-welcome-banner h2 {
+  color: #fff;
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+  line-height: 1.07;
+  letter-spacing: -.025em;
+  font-weight: 650;
+  margin: 0 0 .75rem;
+}
+.upmeet-welcome-banner p {
+  color: #f0f4ef;
+  font-size: .95rem;
+  line-height: 1.5;
+  margin: 0 0 1.1rem;
+}
+.upmeet-welcome-banner a.upmeet-welcome-button {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  text-decoration: none;
+  color: #151a1c;
+  background: #f8f8f2;
+  font-weight: 650;
+  font-size: .875rem;
+  padding: .65rem 1.05rem;
+  border-radius: 999px;
+  border: 0;
+  white-space: nowrap;
+}
+.upmeet-welcome-banner a.upmeet-welcome-button:hover {
+  background: #fff;
+  color: #0b0b0f;
+}
+.upmeet-welcome-banner a.upmeet-welcome-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+.upmeet-welcome-banner img.upmeet-welcome-preview {
+  display: block;
+  border: 1px solid rgb(255 255 255 / 20%);
+  border-radius: .65rem;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 25%);
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .upmeet-welcome-banner {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.35rem;
+    gap: 1.25rem;
+  }
+  .upmeet-welcome-banner::before {
+    background: linear-gradient(180deg, rgb(14 30 33 / 84%), rgb(19 38 43 / 48%));
+  }
+}

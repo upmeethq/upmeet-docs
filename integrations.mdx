@@ -1,50 +1,41 @@
 ---
-title: "ClickUp Integration"
-description: "Launch meetings within ClickUp in seconds"
+title: "Embed UpMeet and connect ClickUp"
+sidebarTitle: "ClickUp & embeds"
+description: "Add a meeting room to ClickUp or embed it on your own website."
 icon: "puzzle-piece"
 ---
 
-## Overview
+Bring your meeting into the place you already work. A room keeps the same link, whether you open it directly, embed it in ClickUp or add it to a website.
 
-The ClickUp integration allows you to add your UpMeet calls directly to your ClickUp workspace lists, dashboards, and whiteboards. This integration aims to make your team more productive by having video calls in lists and dashboards, eliminating the need to dig for meeting links. You can join meetings from an Embed view in ClickUp.
+For an overview of the integration, see [UpMeet for ClickUp](https://upmeet.me/clickup).
 
-## Demo + Setup
-<Frame>
-  <iframe
-    width="560"
-    height="315"
-    src="https://www.youtube.com/embed/05dlS6Drkfc"
-    title="ClickUp Release 3.07 — UpMeet integration"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerPolicy="strict-origin-when-cross-origin"
-    allowFullScreen
-  />
-</Frame>
+## Add an UpMeet room to ClickUp
 
-## How to Setup the Integration
-<Tip>Check the <a href="https://help.clickup.com/hc/en-us/articles/20418380942999-UpMeet-integration">ClickUp Help Docs about the UpMeet integration</a> to check you have everything needed to setup.</Tip>
+You'll need an UpMeet room and a ClickUp account with permission to create an Embed view. ClickUp guests and limited members cannot use the integration.
 
+1. Open your [UpMeet dashboard](https://upmeet.me/dashboard) and create a room if you haven't already.
+2. Choose **Copy ClickUp link** from the room's three-dot menu. You can also select the room and expand **Add as a view in ClickUp** under **Share**.
+3. In ClickUp, open the List, Folder or Space where you want the meeting. Add an **Embed** view.
+4. Paste your UpMeet ClickUp link into the view and save it.
+5. Open the view to join the meeting. Allow camera and microphone permissions when prompted.
 
-Setting up the UpMeet and ClickUp integration involves a few easy steps. Here's a step-by-step guide:
+Read the [ClickUp guide to embedding content](https://help.clickup.com/hc/en-us/articles/6310077597335-Add-an-Embed-view) for the latest steps in ClickUp. To add a room to a ClickUp Dashboard instead, choose a [Custom Embed card](https://help.clickup.com/hc/en-us/articles/6312198759319-Embed-cards), if available on your ClickUp plan, and use the room's embed code.
 
-<Steps>
-  <Step title="Sign up for UpMeet">
-    If you haven't already, sign up for an UpMeet account. You can do this by visiting the UpMeet website and following the sign-up process.
-  </Step>
-  
-  <Step title="Get your unique meeting space link">
-    Once you've signed up for UpMeet, you can create unique spaces to meet in. In your dashboard click the ClickUp button for the space you want to add to ClickUp. This link will be used to add your UpMeet calls to your ClickUp workspace.
-  </Step>
-  
-  <Step title="Open ClickUp">
-    Navigate to your ClickUp workspace. If you don't have a ClickUp account, you'll need to create one.
-  </Step>
-  
-  <Step title="Add the UpMeet link to an Embed view in ClickUp">
-    In your ClickUp workspace, you can add the UpMeet link to an Embed view. This will allow you to join UpMeet calls directly from ClickUp.
-  </Step>
-</Steps>
+<Note>The dedicated ClickUp embed currently uses the previous meeting interface. You can use the standard room join link to open the new experience in a browser tab.</Note>
 
-Once the integration is set up, you can start adding UpMeet calls to your ClickUp workspace lists, dashboards, and whiteboards. This will make it easier for you and your team to join meetings and stay productive.
+## Browse ClickUp tasks from a call
 
-<img src="/images/2024/app-center.png" />
+In the new meeting experience, open **More options > ClickUp** when available. Connect using your personal ClickUp API token to browse your workspaces, spaces, lists and tasks. Selecting a task opens it in ClickUp.
+
+Your token is a credential. Only use it in the intended connection form, and never paste it into meeting chat or share it with others. Select **Disconnect** when you're finished.
+
+## Embed on your website
+
+1. Open **Rooms** in the dashboard and select your room.
+2. Under **Share**, expand **Embed on your site** and copy the HTML.
+3. Paste the embed into your site's HTML or supported embed block.
+4. Publish and test the embedded meeting in the browser.
+
+Keep the embed's supplied permission settings so the browser can make camera, microphone and screen sharing available. The host website's own security settings and the browser may also affect these permissions.
+
+If your guests can't connect from an embed, send them the ordinary join link or [contact support](mailto:team@upmeet.me).
