@@ -12,7 +12,7 @@
   padding: 2rem 1.75rem;
   border-radius: 1rem;
   border: 1px solid rgb(25 30 32 / 16%);
-  background: #29545a;
+  background: #4a4438;
   color: #fff;
 }
 .upmeet-welcome-banner > .upmeet-welcome-art {
@@ -47,7 +47,7 @@
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(100deg, rgb(14 30 33 / 84%), rgb(19 38 43 / 38%));
+  background: linear-gradient(100deg, rgb(26 24 19 / 84%), rgb(27 26 22 / 30%));
 }
 .upmeet-welcome-banner-copy,
 .upmeet-welcome-banner > .upmeet-welcome-preview {
@@ -125,6 +125,6 @@
     gap: 1.25rem;
   }
   .upmeet-welcome-banner::before {
-    background: linear-gradient(180deg, rgb(14 30 33 / 84%), rgb(19 38 43 / 48%));
+    background: linear-gradient(180deg, rgb(26 24 19 / 86%), rgb(27 26 22 / 45%));
   }
 }
