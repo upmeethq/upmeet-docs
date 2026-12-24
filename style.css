@@ -128,3 +128,33 @@
     background: linear-gradient(180deg, rgb(26 24 19 / 86%), rgb(27 26 22 / 45%));
   }
 }
+
+/* A welcoming overview, without changing the navigation on individual guides.
+   The wide page mode handles the original theme. These layout attributes
+   also cover newer Mintlify theme versions. */
+html:is([data-current-path="/welcome"], [data-current-path="/welcome/"], [data-current-path="/"]) [data-layout-item="layout"] {
+  --container-column: 54rem;
+  --rail-width: 0px;
+}
+html:is([data-current-path="/welcome"], [data-current-path="/welcome/"], [data-current-path="/"]) :is([data-rail="toc"], [data-layout-item="table-of-contents"], #table-of-contents) {
+  display: none;
+}
+html:is([data-current-path="/welcome"], [data-current-path="/welcome/"], [data-current-path="/"]) :is([data-layout-item="page-header"], #header) {
+  text-align: center;
+  margin-inline: auto;
+}
+html:is([data-current-path="/welcome"], [data-current-path="/welcome/"], [data-current-path="/"]) :is([data-layout-item="page-header"], #header) > div {
+  justify-content: center;
+}
+html:is([data-current-path="/welcome"], [data-current-path="/welcome/"], [data-current-path="/"]) :is([data-layout-item="page-header"], #header) :is(h1, p) {
+  text-align: center;
+  margin-inline: auto;
+}
+html:is([data-current-path="/welcome"], [data-current-path="/welcome/"], [data-current-path="/"]) :is([data-layout-item="page-header"], #header) h1 {
+  width: 100%;
+  letter-spacing: -.025em;
+}
+html:is([data-current-path="/welcome"], [data-current-path="/welcome/"], [data-current-path="/"]) :is([data-layout-item="page-header"], #header) p {
+  max-width: 42rem;
+  text-wrap: balance;
+}
